@@ -1,32 +1,21 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
-<br>
-<p>
-     I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
-</p>
-<hr>
-<br>
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="Group 6"/>
-  <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Group 7"/>
-  <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Group 8"/>
-  <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="Group 8"/>
+  <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
+  <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Fear is the mindkiller"/>
+  <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Lygon is dead"/>
+  <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="La simplicité est la sophistication suprême"/>
+</p>
+
+<p>
+     I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
 </p>
 
 <br>
 
 ![3d commit history](./profile-3d-contrib/profile-customize.svg)
 
-## Time continues to flow, and time brings change.
-> "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
-
-<video src="https://github.com/user-attachments/assets/00511501-466e-4c7e-8070-395d415754fb" width="2840" controls></video>
-
-<br>
-
-<br>
-
-## 📊 Projects Overview
+## Projects Overview
 
 ### Core projects
 
@@ -54,7 +43,8 @@
 | [toadkeep-II_core](https://github.com/lyszt/toadkeep-II_core) | Keyboard prosthesis: mark dead physical keys, then chord their row-neighbors to type the missing character. Kotlin/JavaFX, JNativeHook + xdotool, ABNT2, Linux/X11. |
 | [undertale-in-extremis_core](https://github.com/lyszt/undertale-in-extremis_core) | Project for Computer Organization (Organização de Computadores). Undertale-like Assembly Risc-V RPG battle simulator.  |
 
-### Education projects
+<details>
+<summary><b>Education projects</b> (7)</summary>
 
 | Project | Description |
 | --- | --- |
@@ -66,7 +56,10 @@
 | [trabalho-1-bd2_edu](https://github.com/lyszt/trabalho-1-bd2_edu) | Esta atividade consiste em ler arquivos de metadados e dados para simular um select * from table.  Para tal, serão fornecidos três arquivos: um contendo o metadado da tabela (table.dic), outro o metadado dos atributos (att.dic) e um outro com os dados de uma das tabelas presentes no table.dic (11.dat). |
 | [workonomia_edu](https://github.com/lyszt/workonomia_edu) | Workonomia is an economic management simulator developed in Java using the Swing library, focused on resource management and system optimization. |
 
-### Legacy projects
+</details>
+
+<details>
+<summary><b>Legacy projects</b> (6)</summary>
 
 | Project | Description |
 | --- | --- |
@@ -77,18 +70,28 @@
 | [scarlett-dash_legacy](https://github.com/lyszt/scarlett-dash_legacy) | Personal dashboard. |
 | [scarlett-gateway_legacy](https://github.com/lyszt/scarlett-gateway_legacy) | Now doesn't exist. Early version of LYSZT Tessera, Scarlett Citadel written in PHP. Very early times. |
 
-<br><br>
+</details>
 
-| Property | Data |
+## Stack
+
+| Category | Tools |
 | --- | --- |
-| Languages | ![Assembly](https://img.shields.io/badge/Assembly-007AAC?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=for-the-badge) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Prolog](https://img.shields.io/badge/Prolog-000000?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-000000?style=for-the-badge) ![TeX](https://img.shields.io/badge/TeX-008080?style=for-the-badge&logo=latex&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| Frameworks / Libraries | ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![JQUERY](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white) ![BOOTSTRAP](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) |
-| Database | ![SQLITE](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) |
-| OS / Platforms | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Microsoft](https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) |
-| Documentation / Markup | ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) |
-| Competitive Programming | ![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06) ![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white) |
-| Design Tools | ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) |
+| Languages | ![Assembly](https://img.shields.io/badge/Assembly-0b1027?style=flat-square&logo=assemblyscript&logoColor=aab0cd) ![C](https://img.shields.io/badge/C-0b1027?style=flat-square&logo=c&logoColor=aab0cd) ![C++](https://img.shields.io/badge/C%2B%2B-0b1027?style=flat-square&logo=cplusplus&logoColor=aab0cd) ![Elixir](https://img.shields.io/badge/Elixir-0b1027?style=flat-square&logo=elixir&logoColor=aab0cd) ![HTML](https://img.shields.io/badge/HTML-0b1027?style=flat-square&logo=html5&logoColor=aab0cd) ![Java](https://img.shields.io/badge/Java-0b1027?style=flat-square&logo=openjdk&logoColor=aab0cd) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1027?style=flat-square&logo=javascript&logoColor=aab0cd) ![Kotlin](https://img.shields.io/badge/Kotlin-0b1027?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-0b1027?style=flat-square&logo=php&logoColor=aab0cd) ![Prolog](https://img.shields.io/badge/Prolog-0b1027?style=flat-square) ![Python](https://img.shields.io/badge/Python-0b1027?style=flat-square&logo=python&logoColor=aab0cd) ![Shell](https://img.shields.io/badge/Shell-0b1027?style=flat-square) ![TeX](https://img.shields.io/badge/TeX-0b1027?style=flat-square&logo=latex&logoColor=aab0cd) ![TypeScript](https://img.shields.io/badge/TypeScript-0b1027?style=flat-square&logo=typescript&logoColor=aab0cd) |
+| Frameworks / Libraries | ![Pandas](https://img.shields.io/badge/pandas-0b1027?style=flat-square&logo=pandas&logoColor=aab0cd) ![JQUERY](https://img.shields.io/badge/jQuery-0b1027?style=flat-square&logo=jquery&logoColor=aab0cd) ![BOOTSTRAP](https://img.shields.io/badge/Bootstrap-0b1027?style=flat-square&logo=bootstrap&logoColor=aab0cd) ![NumPy](https://img.shields.io/badge/numpy-0b1027?style=flat-square&logo=numpy&logoColor=aab0cd) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1027?style=flat-square) |
+| Database | ![SQLITE](https://img.shields.io/badge/SQLite-0b1027?style=flat-square&logo=sqlite&logoColor=aab0cd) |
+| OS / Platforms | ![Linux](https://img.shields.io/badge/Linux-0b1027?style=flat-square&logo=linux&logoColor=aab0cd) ![Microsoft](https://img.shields.io/badge/Microsoft-0b1027?style=flat-square) |
+| Documentation / Markup | ![Markdown](https://img.shields.io/badge/markdown-0b1027?style=flat-square&logo=markdown&logoColor=aab0cd) ![LaTeX](https://img.shields.io/badge/latex-0b1027?style=flat-square&logo=latex&logoColor=aab0cd) |
+| Competitive Programming | ![LeetCode](https://img.shields.io/badge/LeetCode-0b1027?style=flat-square&logo=leetcode&logoColor=aab0cd) ![Codeforces](https://img.shields.io/badge/Codeforces-0b1027?style=flat-square&logo=codeforces&logoColor=aab0cd) |
+| Design Tools | ![Adobe](https://img.shields.io/badge/adobe-0b1027?style=flat-square) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-0b1027?style=flat-square) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-0b1027?style=flat-square) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-0b1027?style=flat-square) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-0b1027?style=flat-square) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-0b1027?style=flat-square) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-0b1027?style=flat-square) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-0b1027?style=flat-square) ![Blender](https://img.shields.io/badge/blender-0b1027?style=flat-square&logo=blender&logoColor=aab0cd) ![Figma](https://img.shields.io/badge/figma-0b1027?style=flat-square&logo=figma&logoColor=aab0cd) ![Krita](https://img.shields.io/badge/Krita-0b1027?style=flat-square&logo=krita&logoColor=aab0cd) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-0b1027?style=flat-square) |
 
-<br><br>
+<hr>
 
-[![Académie Impériale des Beaux Arts](https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F%20Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts%20%F0%9F%92%99-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lyszt/Academie-de-Lyszt)
+## Time continues to flow, and time brings change.
+
+> "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
+
+<video src="https://github.com/user-attachments/assets/00511501-466e-4c7e-8070-395d415754fb" width="100%" controls></video>
+
+<br>
+
+[![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
