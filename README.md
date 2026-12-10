@@ -11,13 +11,10 @@
      I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
 </p>
 
-<br>
-
-![3d commit history](./profile-3d-contrib/profile-customize.svg)
-
 ## Projects Overview
 
-### Core projects
+<details>
+<summary><b>Core projects</b> (21)</summary>
 
 | Project | Description |
 | --- | --- |
@@ -42,6 +39,8 @@
 | [the-repositorium_core](https://github.com/lyszt/the-repositorium_core) | Github Pages Dev Diary and documentation for my projects.  |
 | [toadkeep-II_core](https://github.com/lyszt/toadkeep-II_core) | Keyboard prosthesis: mark dead physical keys, then chord their row-neighbors to type the missing character. Kotlin/JavaFX, JNativeHook + xdotool, ABNT2, Linux/X11. |
 | [undertale-in-extremis_core](https://github.com/lyszt/undertale-in-extremis_core) | Project for Computer Organization (Organização de Computadores). Undertale-like Assembly Risc-V RPG battle simulator.  |
+
+</details>
 
 <details>
 <summary><b>Education projects</b> (7)</summary>
@@ -74,15 +73,19 @@
 
 ## Stack
 
+![3d commit history](./profile-3d-contrib/profile-customize.svg)
+
+<br>
+
 | Category | Tools |
 | --- | --- |
 | Languages | ![Assembly](https://img.shields.io/badge/Assembly-0b1027?style=flat-square&logo=assemblyscript&logoColor=aab0cd) ![C](https://img.shields.io/badge/C-0b1027?style=flat-square&logo=c&logoColor=aab0cd) ![C++](https://img.shields.io/badge/C%2B%2B-0b1027?style=flat-square&logo=cplusplus&logoColor=aab0cd) ![Elixir](https://img.shields.io/badge/Elixir-0b1027?style=flat-square&logo=elixir&logoColor=aab0cd) ![HTML](https://img.shields.io/badge/HTML-0b1027?style=flat-square&logo=html5&logoColor=aab0cd) ![Java](https://img.shields.io/badge/Java-0b1027?style=flat-square&logo=openjdk&logoColor=aab0cd) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1027?style=flat-square&logo=javascript&logoColor=aab0cd) ![Kotlin](https://img.shields.io/badge/Kotlin-0b1027?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-0b1027?style=flat-square&logo=php&logoColor=aab0cd) ![Prolog](https://img.shields.io/badge/Prolog-0b1027?style=flat-square) ![Python](https://img.shields.io/badge/Python-0b1027?style=flat-square&logo=python&logoColor=aab0cd) ![Shell](https://img.shields.io/badge/Shell-0b1027?style=flat-square) ![TeX](https://img.shields.io/badge/TeX-0b1027?style=flat-square&logo=latex&logoColor=aab0cd) ![TypeScript](https://img.shields.io/badge/TypeScript-0b1027?style=flat-square&logo=typescript&logoColor=aab0cd) |
-| Frameworks / Libraries | ![Pandas](https://img.shields.io/badge/pandas-0b1027?style=flat-square&logo=pandas&logoColor=aab0cd) ![JQUERY](https://img.shields.io/badge/jQuery-0b1027?style=flat-square&logo=jquery&logoColor=aab0cd) ![BOOTSTRAP](https://img.shields.io/badge/Bootstrap-0b1027?style=flat-square&logo=bootstrap&logoColor=aab0cd) ![NumPy](https://img.shields.io/badge/numpy-0b1027?style=flat-square&logo=numpy&logoColor=aab0cd) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1027?style=flat-square) |
-| Database | ![SQLITE](https://img.shields.io/badge/SQLite-0b1027?style=flat-square&logo=sqlite&logoColor=aab0cd) |
+| Frameworks / Libraries | ![Pandas](https://img.shields.io/badge/Pandas-0b1027?style=flat-square&logo=pandas&logoColor=aab0cd) ![jQuery](https://img.shields.io/badge/jQuery-0b1027?style=flat-square&logo=jquery&logoColor=aab0cd) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0b1027?style=flat-square&logo=bootstrap&logoColor=aab0cd) ![NumPy](https://img.shields.io/badge/NumPy-0b1027?style=flat-square&logo=numpy&logoColor=aab0cd) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1027?style=flat-square) |
+| Database | ![SQLite](https://img.shields.io/badge/SQLite-0b1027?style=flat-square&logo=sqlite&logoColor=aab0cd) |
 | OS / Platforms | ![Linux](https://img.shields.io/badge/Linux-0b1027?style=flat-square&logo=linux&logoColor=aab0cd) ![Microsoft](https://img.shields.io/badge/Microsoft-0b1027?style=flat-square) |
-| Documentation / Markup | ![Markdown](https://img.shields.io/badge/markdown-0b1027?style=flat-square&logo=markdown&logoColor=aab0cd) ![LaTeX](https://img.shields.io/badge/latex-0b1027?style=flat-square&logo=latex&logoColor=aab0cd) |
+| Documentation / Markup | ![Markdown](https://img.shields.io/badge/Markdown-0b1027?style=flat-square&logo=markdown&logoColor=aab0cd) ![LaTeX](https://img.shields.io/badge/LaTeX-0b1027?style=flat-square&logo=latex&logoColor=aab0cd) |
 | Competitive Programming | ![LeetCode](https://img.shields.io/badge/LeetCode-0b1027?style=flat-square&logo=leetcode&logoColor=aab0cd) ![Codeforces](https://img.shields.io/badge/Codeforces-0b1027?style=flat-square&logo=codeforces&logoColor=aab0cd) |
-| Design Tools | ![Adobe](https://img.shields.io/badge/adobe-0b1027?style=flat-square) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-0b1027?style=flat-square) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-0b1027?style=flat-square) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-0b1027?style=flat-square) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-0b1027?style=flat-square) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-0b1027?style=flat-square) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-0b1027?style=flat-square) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-0b1027?style=flat-square) ![Blender](https://img.shields.io/badge/blender-0b1027?style=flat-square&logo=blender&logoColor=aab0cd) ![Figma](https://img.shields.io/badge/figma-0b1027?style=flat-square&logo=figma&logoColor=aab0cd) ![Krita](https://img.shields.io/badge/Krita-0b1027?style=flat-square&logo=krita&logoColor=aab0cd) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-0b1027?style=flat-square) |
+| Design Tools | ![Adobe](https://img.shields.io/badge/Adobe-0b1027?style=flat-square) ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-0b1027?style=flat-square) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-0b1027?style=flat-square) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-0b1027?style=flat-square) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-0b1027?style=flat-square) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-0b1027?style=flat-square) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-0b1027?style=flat-square) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-0b1027?style=flat-square) ![Blender](https://img.shields.io/badge/Blender-0b1027?style=flat-square&logo=blender&logoColor=aab0cd) ![Figma](https://img.shields.io/badge/Figma-0b1027?style=flat-square&logo=figma&logoColor=aab0cd) ![Krita](https://img.shields.io/badge/Krita-0b1027?style=flat-square&logo=krita&logoColor=aab0cd) ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-0b1027?style=flat-square) |
 
 <hr>
 
@@ -95,3 +98,7 @@
 <br>
 
 [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
+
+<br>
+
+<a href="https://lyszt.net/"><img src="./assets/button-lyszt-net.png" height="42" alt="lyszt.net"/></a>
