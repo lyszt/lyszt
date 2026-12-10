@@ -95,20 +95,7 @@ I am a web and software developer and designer who builds interactive tools and 
 
 **O Fortuna**
 
-<img src="./assets/quotation.svg" width="64" alt=""/>
-
-O Fortuna  
-velut luna  
-statu variabilis,  
-semper crescis  
-aut decrescis;  
-vita detestabilis  
-nunc obdurat  
-et tunc curat  
-ludo mentis aciem,  
-egestatem,  
-potestatem  
-dissolvit ut glaciem.
+<img src="./assets/quotation.svg" width="24" alt=""/> O Fortuna velut luna statu variabilis, semper crescis aut decrescis; vita detestabilis nunc obdurat et tunc curat ludo mentis aciem, egestatem, potestatem dissolvit ut glaciem.
 
 [![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/) [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
 
