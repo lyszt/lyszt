@@ -89,11 +89,11 @@
 
 <hr>
 
-## Time continues to flow, and time brings change.
-
 <table>
 <tr>
 <td width="50%" valign="top">
+
+## Time continues to flow, and time brings change.
 
 > "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
 
@@ -102,11 +102,10 @@
 
 <img src="https://github.com/user-attachments/assets/7561f455-efe7-41db-8499-6d67811587f6" width="100%" alt="Armored figure in black with a glowing crimson visor"/>
 
-</td>
-</tr>
-</table>
-
-
 <br>
 
 [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt) [![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/)
+
+</td>
+</tr>
+</table>
