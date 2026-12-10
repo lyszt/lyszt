@@ -1,7 +1,5 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 <br>
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=F7F7F7&width=435&lines=Pourquoi+la+lune+est-elle+si+loin+de+la+terre%3F)](https://git.io/typing-svg)
-
 <p>
      I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
 </p>
@@ -12,6 +10,7 @@
   <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="Group 6"/>
   <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Group 7"/>
   <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Group 8"/>
+  <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="Group 8"/>
 </p>
 
 <br>
@@ -19,9 +18,6 @@
 ![3d commit history](./profile-3d-contrib/profile-green-animate.svg)
 
 ## Time continues to flow, and time brings change.
-
-<br><br>
-
 > "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
 
 <video src="https://github.com/user-attachments/assets/00511501-466e-4c7e-8070-395d415754fb" width="2840" controls></video>
