@@ -93,7 +93,8 @@
 
 > "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
 
-![Armored figure in black with a glowing crimson visor](https://64.media.tumblr.com/e2ac70ea2c9ab3f62d7739b78401c8d4/f5f218004cbffc85-42/s540x810/b9ae16f2b86ed2a1cd27ffb015d2dbd3091cd3e5.gifv)
+<img width="540" height="430" alt="tumblr_e2ac70ea2c9ab3f62d7739b78401c8d4_b9ae16f2_540" src="https://github.com/user-attachments/assets/7561f455-efe7-41db-8499-6d67811587f6" />
+
 
 <br>
 
