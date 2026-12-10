@@ -1,15 +1,18 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 
+
+
+<p>
+     I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
+</p>
+<br>
 <p align="left">
   <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
   <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Fear is the mindkiller"/>
   <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Lygon is dead"/>
   <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="La simplicité est la sophistication suprême"/>
 </p>
-
-<p>
-     I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
-</p>
+<br>
 
 ## Projects Overview
 
