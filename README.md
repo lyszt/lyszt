@@ -1,6 +1,6 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 
-
+### Ergo Sum
 
 <p>
      I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
