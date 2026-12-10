@@ -1,10 +1,8 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 
-### In Propria Persona
+### Quid sum miser tunc dicturus
 
 I am a web and software developer and designer who builds interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine learning, and language learning. For several years, I have worked independently as a freelance web developer and graphic designer, specializing in UI/UX and systems-level software development. Fluent in French, English, and Portuguese.
-
-[![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/) [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
@@ -15,20 +13,17 @@ I am a web and software developer and designer who builds interactive tools and 
 
 ---
 
-### Corpus Juris
+### Liber scriptus proferetur, in quo totum continetur
 
-| Featured Project | Description |
+<details>
+<summary><b>Core Projects</b> (21)</summary>
+
+| Project | Description |
 | --- | --- |
 | [litessera-lux](https://lyszt.net/en/toolkit/litessera-lux?view=full) | RISC-V simulator with an instruction reference, GPIO visualizer, and multilingual lessons. |
 | [toadkeep-II_core](https://github.com/lyszt/toadkeep-II_core) | Keyboard prosthesis: mark dead physical keys, then chord their row-neighbors to type missing characters (Kotlin/JavaFX, X11). |
 | [talleyrand_core](https://github.com/lyszt/talleyrand_core) | `.config` Linux configuration manager built in C++. |
 | [dannazione-di-provvidenza_core](https://github.com/lyszt/dannazione-di-provvidenza_core) | AI-powered language learning assistant with OCR, translation services, and a Firefox browser extension. |
-
-<details>
-<summary><b>Additional Core Projects</b> (17)</summary>
-
-| Project | Description |
-| --- | --- |
 | [alisa-v-zadzerkalli_core](https://github.com/lyszt/alisa-v-zadzerkalli_core) | Alisa v Zadzerkalli — a Discord bot written in C++. |
 | [capitalisme-automatique_core](https://github.com/lyszt/capitalisme-automatique_core) | Python sequel to an earlier Java society simulator. |
 | [cat-clock_core](https://github.com/lyszt/cat-clock_core) | Pomodoro cat clock. |
@@ -80,7 +75,7 @@ I am a web and software developer and designer who builds interactive tools and 
 
 ---
 
-### Modus Operandi
+### Tuba mirum spargens sonum per sepulcra regionum
 
 ![3d commit history](./profile-3d-contrib/profile-customize.svg)
 
@@ -100,20 +95,22 @@ I am a web and software developer and designer who builds interactive tools and 
 
 **O Fortuna**
 
-> O Fortuna  
-> velut luna  
-> statu variabilis,  
-> semper crescis  
-> aut decrescis;  
-> vita detestabilis  
-> nunc obdurat  
-> et tunc curat  
-> ludo mentis aciem,  
-> egestatem,  
-> potestatem  
-> dissolvit ut glaciem.
+<img src="./assets/quotation.svg" width="64" alt=""/>
 
-*— Carmina Burana, c. 1230*
+O Fortuna  
+velut luna  
+statu variabilis,  
+semper crescis  
+aut decrescis;  
+vita detestabilis  
+nunc obdurat  
+et tunc curat  
+ludo mentis aciem,  
+egestatem,  
+potestatem  
+dissolvit ut glaciem.
+
+[![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/) [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
 
 </td>
 <td width="45%" valign="middle">
