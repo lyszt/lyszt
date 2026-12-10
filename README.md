@@ -1,17 +1,18 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
-<br><br>
-
+<br>
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=F7F7F7&width=435&lines=Pourquoi+la+lune+est-elle+si+loin+de+la+terre%3F)](https://git.io/typing-svg)
 <p>
      I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
 </p>
 <br>
 
- [![forthebadge](https://forthebadge.com/images/badges/built-with-science.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/approved-by-veridian-dynamics.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/powered-by-flux-capacitor.svg)](https://forthebadge.com)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="Group 6"/>
+  <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Group 7"/>
+  <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Group 8"/>
+</p>
 
-<br><br>
+<br>
 
 ![3d commit history](./profile-3d-contrib/profile-green-animate.svg)
 
