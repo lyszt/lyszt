@@ -1,4 +1,4 @@
-![HomeBanner](https://i.imgur.com/kdqWiQb.png)
+![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 <br><br>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=F7F7F7&width=435&lines=Pourquoi+la+lune+est-elle+si+loin+de+la+terre%3F)](https://git.io/typing-svg)
