@@ -93,12 +93,8 @@
 
 > "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
 
-<video src="https://github.com/user-attachments/assets/00511501-466e-4c7e-8070-395d415754fb" width="100%" controls></video>
+![Armored figure in black with a glowing crimson visor](https://64.media.tumblr.com/e2ac70ea2c9ab3f62d7739b78401c8d4/f5f218004cbffc85-42/s540x810/b9ae16f2b86ed2a1cd27ffb015d2dbd3091cd3e5.gifv)
 
 <br>
 
-[![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
-
-<br>
-
-<a href="https://lyszt.net/"><img src="./assets/button-lyszt-net.png" height="42" alt="lyszt.net"/></a>
+[![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt) [![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/)
