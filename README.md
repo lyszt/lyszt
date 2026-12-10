@@ -5,13 +5,16 @@
 <p>
      I am a web and software developer and designer who enjoys creating interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine-learning and language-learning. For several years, I have been working independently as a freelance web developer and graphic designer, specializing in user-centric design (UI/UX) and software development. I am fluent in French, English, and Portuguese.
 </p>
+
 <br>
+
 <p align="left">
   <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
   <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Fear is the mindkiller"/>
   <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Lygon is dead"/>
   <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="La simplicité est la sophistication suprême"/>
 </p>
+
 <br>
 
 ### Opera
@@ -97,19 +100,27 @@
 <td width="50%" valign="top">
 
 <br>
-     
+
 <b>Omnia mutantur</b>
+
 <br>
+
 > "It's disguised. It's camouflaged as a 1963 police telephone box. Every time the TARDIS materializes in a new location, within the first nanosecond of landing, it analyzes the surrounding environment, calculates a twelve-dimensional data map of everything within a thousand-mile radius, and then determines which outer shell would blend in best with the environment... and then it disguises itself as a 1963 police telephone box."
 
 <br>
 
 [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt) [![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/)
 
+<br>
+
 </td>
 <td width="50%" valign="top">
 
+<br>
+
 <img src="https://github.com/user-attachments/assets/7561f455-efe7-41db-8499-6d67811587f6" width="100%" alt="Armored figure in black with a glowing crimson visor"/>
+
+<br>
 
 </td>
 </tr>
