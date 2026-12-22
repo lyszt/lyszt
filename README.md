@@ -1,19 +1,11 @@
 ![HomeBanner](https://i.imgur.com/Ib8ow03.png)
 
-### Quid sum miser tunc dicturus
 
 I am a web and software developer and designer who builds interactive tools and interfaces. Interested in modernism, minimalism, computational graphics, machine learning, and language learning. For several years, I have worked independently as a freelance web developer and graphic designer, specializing in UI/UX and systems-level software development. Fluent in French, English, and Portuguese.
 
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
-  <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Fear is the mindkiller"/>
-  <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Lygon is dead"/>
-  <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="La simplicité est la sophistication suprême"/>
-</p>
 
 ---
 
-### Liber scriptus proferetur, in quo totum continetur
 
 <details>
 <summary><b>Core Projects</b> (21)</summary>
@@ -75,8 +67,6 @@ I am a web and software developer and designer who builds interactive tools and 
 
 ---
 
-### Tuba mirum spargens sonum per sepulcra regionum
-
 ![3d commit history](./profile-3d-contrib/profile-customize.svg)
 
 | Category | Stack |
@@ -96,3 +86,9 @@ I am a web and software developer and designer who builds interactive tools and 
 
 > I say nothing to you at present of the person who is destined to succeed me, and you do not expect that I should make any allusion to this subject. You might suspect the feelings which dictated my language; nevertheless, you can never doubt of the sincerity of my wishes for your happiness; may it at least afford me some consolation for my sufferings. Great indeed will be that happiness if it should ever bear any proportion to them!
 
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/246244f9-c806-4b58-bf22-cb7feb5a9255" height="42" alt="I will not fear"/>
+  <img src="https://github.com/user-attachments/assets/ee7c7740-3f1f-45c2-9241-2b80aaad20f1" height="42" alt="Fear is the mindkiller"/>
+  <img src="https://github.com/user-attachments/assets/4337ed58-59c6-4c15-aa9a-fa9adffbae07" height="42" alt="Lygon is dead"/>
+  <img src="https://github.com/user-attachments/assets/4e14e508-3ba6-499a-a675-66a266b81c08" height="42" alt="La simplicité est la sophistication suprême"/>
+</p>
