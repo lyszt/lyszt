@@ -88,22 +88,11 @@ I am a web and software developer and designer who builds interactive tools and 
 | Design & Media | ![Figma](https://img.shields.io/badge/Figma-0b1027?style=flat-square&logo=figma&logoColor=aab0cd) ![Blender](https://img.shields.io/badge/Blender-0b1027?style=flat-square&logo=blender&logoColor=aab0cd) ![Krita](https://img.shields.io/badge/Krita-0b1027?style=flat-square&logo=krita&logoColor=aab0cd) ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-0b1027?style=flat-square) ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-0b1027?style=flat-square) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-0b1027?style=flat-square) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-0b1027?style=flat-square) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-0b1027?style=flat-square) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-0b1027?style=flat-square) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-0b1027?style=flat-square) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-0b1027?style=flat-square) |
 
 ---
+> My forebodings are realised! You have just pronounced the word which separates us for ever; the rest is nothing more than mere formality. Such, then, is the result, I shall not say of so many sacrifices (they were light to me, since they had you for their object), but of an unbounded friendship on my part and of the most solemn oaths on yours! It would be a consolation for me if the state which you allege as your motive were to repay my sacrifice by justifying your conduct! But that public consideration which you urge as the ground for deserting me is a mere pretence on your part. Your mistaken ambition has ever been, and will continue to be, the guide of all your actions, a guide which has led you to conquests and to the assumption of a crown, and is now driving you on to disasters and to the brink of a precipice.
 
-<table>
-<tr>
-<td width="55%" valign="middle">
+> You speak of the necessity of contracting an alliance, of giving an heir to your empire, of founding a dynasty! But with whom are you about to form an alliance? with the natural enemy of France, that artful house of Austria, whose detestation of our country has its rise in its innate feelings, in its system, in the laws of necessity. Do you believe that this hatred, of which she has given us such abundant proof, more 320 particularly for the last fifty years, has not been transferred by her from the kingdom of France to the French empire? That the children of Maria Theresa, that skilful sovereign, who purchased from Madame de Pompadour the fatal treaty of 1756, which you never mention without shuddering; do you imagine, I repeat, that her posterity, when inheriting her power, has not also inherited her spirit? I am merely repeating what you have so often said to me; but at that time your ambition was satisfied with humbling a power which you now find it convenient to restore to its former rank. Believe me, as long as you shall exercise a sway over Europe, that power will be submissive to you; but beware of reverses of fortune.
 
-**O Fortuna**
+> As to the necessity of an heir, I must speak out, at the risk of appearing in the character of a mother prejudiced in favour of her son; ought I, in fact, to be silent when I consider the interests of one who is my only delight, and upon whom alone you had built all your hopes? That adoption of the 12th of January 1806 was then another political falsehood! Nevertheless the talents, the virtues of my Eugène are no illusion. How often have you not spoken in his praise? I may say more; you thought it right to reward him by the gift of a throne, and have repeatedly said that he was deserving of greater favours. Well, then! France has frequently re-echoed these praises; but you are now indifferent to the wishes of France.
 
-<img src="./assets/quotation.svg" width="24" alt=""/> O Fortuna velut luna statu variabilis, semper crescis aut decrescis; vita detestabilis nunc obdurat et tunc curat ludo mentis aciem, egestatem, potestatem dissolvit ut glaciem.
+> I say nothing to you at present of the person who is destined to succeed me, and you do not expect that I should make any allusion to this subject. You might suspect the feelings which dictated my language; nevertheless, you can never doubt of the sincerity of my wishes for your happiness; may it at least afford me some consolation for my sufferings. Great indeed will be that happiness if it should ever bear any proportion to them!
 
-[![lyszt.net](https://img.shields.io/badge/lyszt.net-9e132c?style=flat-square&logoColor=f7f7f7)](https://lyszt.net/) [![Académie Impériale des Beaux Arts](https://img.shields.io/badge/Acad%C3%A9mie%20Imp%C3%A9riale%20des%20Beaux%20Arts-9e132c?style=flat-square&logo=github&logoColor=f7f7f7)](https://github.com/lyszt/Academie-de-Lyszt)
-
-</td>
-<td width="45%" valign="middle">
-
-<img src="https://github.com/user-attachments/assets/7561f455-efe7-41db-8499-6d67811587f6" width="100%" alt="Armored figure in black with a glowing crimson visor"/>
-
-</td>
-</tr>
-</table>
